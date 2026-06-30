@@ -1,0 +1,5 @@
+order_id,person_id,order_date,status,total_amount,currency,payment_method,shipping_method,notes
+B001,901,2024-01-10,Delivered,INVALID_PRICE,USD,Credit Card,Express,Text instead of number
+B002,902,2024-01-11,Delivered,NaN,USD,PayPal,Standard,Not a number
+B003,903,2024-01-12,Delivered,abc123,USD,Debit Card,Express,String value
+B004,904,2024-01-13,Pending,150.00,USD,Cash,Standard,This row is OK but previous are bad
